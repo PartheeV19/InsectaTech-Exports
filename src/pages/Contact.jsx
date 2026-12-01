@@ -1,12 +1,16 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import useScrollReveal from '../hooks/useScrollReveal';
+import { PRODUCT_SECTORS } from '../data/productsData';
 
 const Contact = () => {
   useScrollReveal();
+  const [searchParams] = useSearchParams();
   const [formStatus, setFormStatus] = useState('idle');
   const [countryCode, setCountryCode] = useState('+91');
+  const [selectedProductOverride, setSelectedProductOverride] = useState(null);
+  const selectedProduct = selectedProductOverride ?? (searchParams.get('category') || '');
 
   const countryCodes = [
     { code: '+91',  flag: '🇮🇳', name: 'India' },
@@ -202,14 +206,18 @@ const Contact = () => {
                   </div>
                   <div className="form-group">
                     <label htmlFor="product">Product Interest</label>
-                    <select id="product" name="product">
+                    <select
+                      id="product"
+                      name="product"
+                      value={selectedProduct}
+                      onChange={e => setSelectedProductOverride(e.target.value)}
+                    >
                       <option value="">Select a category</option>
-                      <option value="agri">Agri Commodities & Food</option>
-                      <option value="feed">Animal Feed Ingredients</option>
-                      <option value="bioenergy">Bio-Energy & Fertilizers</option>
-                      <option value="engineering">Engineering & Industrial</option>
-                      <option value="textiles">Textiles & Apparel</option>
-                      <option value="healthcare">Healthcare & Wellness</option>
+                      {PRODUCT_SECTORS.map(sector => (
+                        <option key={sector.id} value={sector.id}>
+                          {sector.title} {sector.accentTitle}
+                        </option>
+                      ))}
                       <option value="multiple">Multiple Categories</option>
                     </select>
                   </div>

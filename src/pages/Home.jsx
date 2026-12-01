@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import useScrollReveal from '../hooks/useScrollReveal';
 import GlobeComponent from '../components/GlobeComponent';
+import { PRODUCT_SECTORS } from '../data/productsData';
 
 const Home = ({ isPreloading }) => {
   useScrollReveal();
@@ -100,12 +101,12 @@ const Home = ({ isPreloading }) => {
     <>
       <Helmet>
         <title>InsectaTech Exports | India's Multi-Sector Export Company</title>
-        <meta name="description" content="Premium Indian exporter of agri commodities, animal feed ingredients, bio-energy, textiles, healthcare & industrial goods. APEDA, FSSAI & IEC certified. Global delivery from Hyderabad." />
+        <meta name="description" content="Premium Indian exporter of fresh mangoes, agri commodities, eco-friendly tableware & IML packaging, commercial kitchen machinery, brass handicrafts, animal feed, bio-energy, textiles & healthcare. APEDA, FSSAI, USFDA & IEC certified." />
         <link rel="canonical" href="https://insectatechexports.com/" />
         <link rel="preload" as="image" href="/main.jpg" fetchpriority="high" />
         <meta property="og:url" content="https://insectatechexports.com/" />
         <meta property="og:title" content="InsectaTech Exports | India's Multi-Sector Export Company" />
-        <meta property="og:description" content="Premium Indian exporter of agri commodities, animal feed, textiles, healthcare & bio-energy. APEDA, FSSAI & IEC certified." />
+        <meta property="og:description" content="Premium Indian exporter of fresh mangoes, eco tableware & packaging, commercial kitchen machinery, brass handicrafts, animal feed, textiles & bio-energy." />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "WebSite",
@@ -134,7 +135,7 @@ const Home = ({ isPreloading }) => {
                 <span className="word"><span className="word-inner">Markets</span></span>
               </h1>
               <p className="hero-description">
-                A multi-sector export house delivering premium agricultural products, sustainable bio-energy solutions, quality textiles, and innovative healthcare products from the heart of India to partners worldwide.
+                A multi-sector export house delivering fresh Indian mangoes, sustainable tableware & packaging, commercial kitchen machinery, brass handicrafts, animal feed, textiles, and healthcare products from the heart of India to partners worldwide.
               </p>
               <div className="hero-buttons">
                 <Link to="/products" className="btn btn-primary">
@@ -170,23 +171,27 @@ const Home = ({ isPreloading }) => {
       <div className="marquee-section">
         <div className="marquee-track">
           <div className="marquee-item">
+            <span className="marquee-text">Fresh Mangoes</span><span className="marquee-dot"></span>
+            <span className="marquee-text">Eco Tableware</span><span className="marquee-dot"></span>
+            <span className="marquee-text">Kitchen Machinery</span><span className="marquee-dot"></span>
+            <span className="marquee-text">Brass Handicrafts</span><span className="marquee-dot"></span>
             <span className="marquee-text">Agriculture</span><span className="marquee-dot"></span>
             <span className="marquee-text">Animal Feed</span><span className="marquee-dot"></span>
             <span className="marquee-text">Bio-Energy</span><span className="marquee-dot"></span>
-            <span className="marquee-text">Industrial Goods</span><span className="marquee-dot"></span>
             <span className="marquee-text">Textiles</span><span className="marquee-dot"></span>
             <span className="marquee-text">Healthcare</span><span className="marquee-dot"></span>
-            <span className="marquee-text">Sustainability</span><span className="marquee-dot"></span>
             <span className="marquee-text">Global Trade</span><span className="marquee-dot"></span>
           </div>
           <div className="marquee-item" aria-hidden="true">
+            <span className="marquee-text">Fresh Mangoes</span><span className="marquee-dot"></span>
+            <span className="marquee-text">Eco Tableware</span><span className="marquee-dot"></span>
+            <span className="marquee-text">Kitchen Machinery</span><span className="marquee-dot"></span>
+            <span className="marquee-text">Brass Handicrafts</span><span className="marquee-dot"></span>
             <span className="marquee-text">Agriculture</span><span className="marquee-dot"></span>
             <span className="marquee-text">Animal Feed</span><span className="marquee-dot"></span>
             <span className="marquee-text">Bio-Energy</span><span className="marquee-dot"></span>
-            <span className="marquee-text">Industrial Goods</span><span className="marquee-dot"></span>
             <span className="marquee-text">Textiles</span><span className="marquee-dot"></span>
             <span className="marquee-text">Healthcare</span><span className="marquee-dot"></span>
-            <span className="marquee-text">Sustainability</span><span className="marquee-dot"></span>
             <span className="marquee-text">Global Trade</span><span className="marquee-dot"></span>
           </div>
         </div>
@@ -227,7 +232,7 @@ const Home = ({ isPreloading }) => {
         <div className="container">
           <div className="stats-grid">
             <div className="stat-item reveal stagger-1">
-              <div className="stat-number" data-target="50" data-suffix="+">0</div>
+              <div className="stat-number" data-target="100" data-suffix="+">0</div>
               <div className="stat-label">Products Exported</div>
             </div>
             <div className="stat-item reveal stagger-2">
@@ -235,7 +240,7 @@ const Home = ({ isPreloading }) => {
               <div className="stat-label">Countries Served</div>
             </div>
             <div className="stat-item reveal stagger-3">
-              <div className="stat-number" data-target="6">0</div>
+              <div className="stat-number" data-target="9">0</div>
               <div className="stat-label">Industry Sectors</div>
             </div>
             <div className="stat-item reveal stagger-4">
@@ -258,28 +263,27 @@ const Home = ({ isPreloading }) => {
               <h2 className="section-heading reveal">Our Product <span className="text-accent">Portfolio</span></h2>
             </div>
             <p className="section-description reveal">
-              Six diverse sectors, one unwavering standard — delivering India's finest to the world.
+              Nine diverse sectors, one unwavering standard — delivering India's finest to the world.
             </p>
           </div>
 
           <div className="products-grid">
-            {[
-              { id: 'agri', num: '01', title: 'Agri Commodities & Food', excerpt: "Premium rice varieties, aromatic spices, pulses, grains, and sugar — sourced directly from India's finest agricultural regions.", img: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d' },
-              { id: 'feed', num: '02', title: 'Animal Feed Ingredients', excerpt: 'Rice DDGS, Maize DDGS, and Black Soldier Fly (BSF) products — sustainable, protein-rich feed solutions.', img: 'https://images.unsplash.com/photo-1500595046743-cd271d694d30' },
-              { id: 'bioenergy', num: '03', title: 'Bio-Energy & Fertilizers', excerpt: 'Organic frass fertilizer, biomass pellets, and biodiesel — powering a sustainable future.', img: 'https://images.unsplash.com/photo-1473773508845-188df298d2d1' },
-              { id: 'engineering', num: '04', title: 'Engineering & Industrial', excerpt: 'Traditional lac bangles, industrial components, and machinery parts — blending heritage with industry.', img: 'https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261' },
-              { id: 'textiles', num: '05', title: 'Textiles & Apparel', excerpt: "Fine cotton, handcrafted garments, and home textiles — India's legendary textile heritage, exported worldwide.", img: 'https://images.unsplash.com/photo-1558171813-4c088753af8f' },
-              { id: 'healthcare', num: '06', title: 'Healthcare & Wellness', excerpt: 'Herbal medicines, dietary supplements, and ayurvedic products — ancient wisdom for modern wellbeing.', img: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd' }
-            ].map((prod, i) => (
-              <Link to={`/products#${prod.id}`} key={prod.id} className={`product-card reveal stagger-${i + 1}`}>
+            {PRODUCT_SECTORS.map((prod, i) => (
+              <Link to={`/products#${prod.id}`} key={prod.id} className={`product-card reveal stagger-${(i % 6) + 1}`}>
                 <div className="card-image">
-                  <img src={`${prod.img}?w=600&h=750&fit=crop&q=80`} alt={prod.title} width="600" height="750" loading="lazy" />
+                  <img
+                    src={prod.image.startsWith('http') ? `${prod.image.split('?')[0]}?w=600&h=750&fit=crop&q=80` : prod.image}
+                    alt={prod.homeTitle}
+                    width="600"
+                    height="750"
+                    loading="lazy"
+                  />
                 </div>
                 <div className="card-overlay"></div>
                 <div className="card-content">
                   <div className="card-number">{prod.num}</div>
-                  <h3 className="card-title">{prod.title}</h3>
-                  <p className="card-excerpt">{prod.excerpt}</p>
+                  <h3 className="card-title">{prod.homeTitle}</h3>
+                  <p className="card-excerpt">{prod.homeExcerpt}</p>
                   <div className="card-arrow">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
                   </div>
@@ -305,7 +309,7 @@ const Home = ({ isPreloading }) => {
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
               </div>
               <h4 className="why-title">Multi-Sector Expertise</h4>
-              <p className="why-text">Spanning six diverse industries from agriculture to healthcare, we bring cross-sector knowledge that enables unique solutions for global partners.</p>
+              <p className="why-text">Spanning nine diverse industries from fresh mangoes and eco-tableware to kitchen machinery and healthcare, we bring cross-sector knowledge that enables turnkey solutions for global partners.</p>
             </div>
             <div className="why-item reveal stagger-2">
               <div className="why-icon">

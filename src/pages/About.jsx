@@ -51,10 +51,10 @@ const About = () => {
                 <span className="highlight">InsectaTech Exports</span> was founded with a simple yet powerful mission — to connect India's vast natural resources and manufacturing excellence with global markets hungry for quality and sustainability.
               </p>
               <p className="reveal stagger-2">
-                Headquartered in Hyderabad's Cherlapally Industrial Area, we began as a focused agri-commodity exporter. Recognizing the interconnected potential of India's diverse sectors, we expanded into animal feed, bio-energy, textiles, healthcare, and industrial goods.
+                Headquartered in Hyderabad's Cherlapally Industrial Area, we began as a focused agri-commodity exporter. Recognizing the interconnected potential of India's diverse sectors, we expanded into fresh seasonal mangoes, sustainable tableware & IML packaging, commercial kitchen machinery, brass handicrafts, animal feed, bio-energy, textiles, healthcare, and industrial goods.
               </p>
               <p className="reveal stagger-3">
-                Today, we operate across <span className="highlight">six distinct industry verticals</span>, serving clients in over 10 countries. Our growth is driven by an uncompromising commitment to quality standards, sustainable sourcing, and building genuine partnerships that transcend borders.
+                Today, we operate across <span className="highlight">nine distinct industry verticals</span>, serving clients in over 10 countries. Our growth is driven by an uncompromising commitment to quality standards, sustainable sourcing, and building genuine partnerships that transcend borders.
               </p>
             </div>
           </div>
@@ -119,7 +119,7 @@ const About = () => {
               <div className="timeline-item">
                 <div className="timeline-year">Present</div>
                 <h4 className="timeline-title">Scaling Global Partnerships</h4>
-                <p className="timeline-text">Operating across 6 industry verticals, serving 10+ countries, and continuously expanding our product range and market reach.</p>
+                <p className="timeline-text">Operating across 9 industry verticals — from Summer 2026 Indian mango exports and full-container USA foodservice shipments to feed & bio-energy — serving 10+ countries worldwide.</p>
               </div>
             </div>
           </div>

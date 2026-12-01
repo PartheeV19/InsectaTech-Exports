@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { PRODUCT_SECTORS } from '../data/productsData';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -40,6 +41,7 @@ const Footer = () => {
             <ul>
               <li><Link to="/">Home</Link></li>
               <li><Link to="/about">About Us</Link></li>
+              <li><Link to="/certifications">Certifications</Link></li>
               <li><Link to="/products">Products</Link></li>
               <li><Link to="/contact">Contact</Link></li>
             </ul>
@@ -48,12 +50,11 @@ const Footer = () => {
           <div className="footer-column">
             <h4>Products</h4>
             <ul>
-              <li><Link to="/products#agri">Agri Commodities</Link></li>
-              <li><Link to="/products#feed">Animal Feed</Link></li>
-              <li><Link to="/products#bioenergy">Bio-Energy</Link></li>
-              <li><Link to="/products#engineering">Industrial Goods</Link></li>
-              <li><Link to="/products#textiles">Textiles</Link></li>
-              <li><Link to="/products#healthcare">Healthcare</Link></li>
+              {PRODUCT_SECTORS.map(sector => (
+                <li key={sector.id}>
+                  <Link to={`/products#${sector.id}`}>{sector.navLabel}</Link>
+                </li>
+              ))}
             </ul>
           </div>
 

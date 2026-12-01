@@ -9,6 +9,7 @@ import AnnouncementBanner from './components/AnnouncementBanner';
 
 import Home from './pages/Home';
 import About from './pages/About';
+import Certifications from './pages/Certifications';
 import Products from './pages/Products';
 import Contact from './pages/Contact';
 import Connect from './pages/Connect';
@@ -36,6 +37,7 @@ function AppLayout({ loading }) {
         <Routes>
           <Route path="/" element={<Home isPreloading={loading} />} />
           <Route path="/about" element={<About />} />
+          <Route path="/certifications" element={<Certifications />} />
           <Route path="/products" element={<Products />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/connect" element={<Connect />} />
