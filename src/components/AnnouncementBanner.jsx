@@ -30,7 +30,7 @@ const AnnouncementBanner = ({ show }) => {
           </svg>
         </button>
         <div className="announcement-image-wrapper">
-          <img src="/banner-2027-landscape.jpg" alt="InsectaTech Exports — Indian Mango Exports 2027" />
+          <img src="/banner-2027.png" alt="InsectaTech Exports — Indian Mango Exports 2027" />
         </div>
       </div>
     </div>
